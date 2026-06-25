@@ -1,46 +1,57 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Portfolio</title>
+    <title>About | Hayden Richardson</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="/media/HR_Favicon.png">
     <script src="/js/header.js"></script>
-    <script src="/js/projects.js"></script>
     <script src="/js/footer.js"></script>
 </head>
-    <body>
-        <div id="header"></div>
-        <main>
-            <h1 class="home">About me</h1>
-            <div class="center">
-              <div class="container">
-                <div class="column">
-                  <h1>Education</h1>
-                  <p class="about">Computer Engineering student at the University of Maryland</p>
-                  <p>Currently have taken all intro courses</p>
-                  <p>Attended Kent Island High School</p>
-                  <p>Plan to graduate in Spring of 2028</p>
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="about-grid">
+            <div class="about-intro">
+                <span class="eyebrow">About me</span>
+                <h1>Hi, I’m Hayden.</h1>
+                <p>I’m a Computer Engineering student at the University of Maryland focused on aerospace software, embedded systems, and practical engineering tools.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="/media/HR_resume.pdf" download>Download resume</a>
+                    <a class="button secondary" href="home.html">Back to home</a>
                 </div>
-                <div class="column">
-                  <h1>Experience</h1>
-                  <p>5+ years programming</p>
-                  <p>Interned for a local tech company building a customer ticket system</p>
-                  <p>Competed and placed in multiple High School programming competitions</p>
-                  <p>Completed multiple Embedded Systems projects</p>
-                  <a href="/media/HR_resume.pdf" download>Link to download resume</a>
-                </div>
-                <div class="column">
-                  <h1>Interests</h1>
-                  <p>Trying to get better at surfing</p>
-                  <p>Enjoy Computer Gaming</p>
-                  <p>Love watching and reviewing movies on letterboxd(@haydenRich)</p>
-                  <p>Love many genres of music</p>
-                </div>
-              </div>
             </div>
-        </main>
-        <div id="footer"></div>
-    </body>
+
+            <div class="about-cards">
+                <div class="card">
+                    <h2>Snapshot</h2>
+                    <ul>
+                        <li>UMD Computer Engineering student</li>
+                        <li>NASA DAVINCI SWE intern at KBR</li>
+                        <li>5+ years developing software and systems</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2>Experience</h2>
+                    <ul>
+                        <li>Built a customer ticketing system for a local tech team</li>
+                        <li>Delivered embedded firmware prototypes</li>
+                        <li>Led competition projects and collaborative engineering work</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2>Interests</h2>
+                    <ul>
+                        <li>Surfing and outdoor problem solving</li>
+                        <li>Gaming and interactive software</li>
+                        <li>Film, music, and thoughtful design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+</body>
+</html>
