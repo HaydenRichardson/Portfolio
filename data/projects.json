@@ -11,7 +11,7 @@
     {
     "id": "hall-pass",
     "title": "Digital Hall Pass Mock-Up",
-    "description": "Basic webapp to track time and destination of students.",
+    "description": "webapp to track time and destination of students.",
     "tech": ["React","node.js","Postgres"],
     "date": "Dec. 2023",
     "content": "I completed this project in Highschool using simple React and Node.js, effectively tracked time out, destination, and origin of students to eliminate the need for manual tracking."

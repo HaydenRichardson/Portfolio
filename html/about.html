@@ -1,46 +1,58 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About · Hayden Richardson</title>
+    <meta name="description" content="Learn about Hayden Richardson's education, experience, and interests.">
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="/media/HR_Favicon.png">
-    <script src="/js/header.js"></script>
-    <script src="/js/projects.js"></script>
-    <script src="/js/footer.js"></script>
+    <script src="/js/header.js" defer></script>
+    <script src="/js/footer.js" defer></script>
 </head>
-    <body>
-        <div id="header"></div>
-        <main>
-            <h1 class="home">About me</h1>
-            <div class="center">
-              <div class="container">
-                <div class="column">
-                  <h1>Education</h1>
-                  <p class="about">Computer Engineering student at the University of Maryland</p>
-                  <p>Currently have taken all intro courses</p>
-                  <p>Attended Kent Island High School</p>
-                  <p>Plan to graduate in Spring of 2028</p>
-                </div>
-                <div class="column">
-                  <h1>Experience</h1>
-                  <p>5+ years programming</p>
-                  <p>Interned for a local tech company building a customer ticket system</p>
-                  <p>Competed and placed in multiple High School programming competitions</p>
-                  <p>Completed multiple Embedded Systems projects</p>
-                  <a href="/media/HR_resume.pdf" download>Link to download resume</a>
-                </div>
-                <div class="column">
-                  <h1>Interests</h1>
-                  <p>Trying to get better at surfing</p>
-                  <p>Enjoy Computer Gaming</p>
-                  <p>Love watching and reviewing movies on letterboxd(@haydenRich)</p>
-                  <p>Love many genres of music</p>
-                </div>
-              </div>
-            </div>
-        </main>
-        <div id="footer"></div>
-    </body>
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="page-heading">
+            <p class="eyebrow">A little background</p>
+            <h1>Made to understand how things work.</h1>
+            <p>I’m a computer engineering student at the University of Maryland with a growing focus on systems that bridge software and the physical world.</p>
+        </section>
+        <section class="about-grid" aria-label="About Hayden">
+            <article class="about-card">
+                <h2>Education</h2>
+                <ul>
+                    <li>Computer Engineering, University of Maryland</li>
+                    <li>Building a strong foundation in computer engineering coursework</li>
+                    <li>Expected graduation: Spring 2028</li>
+                    <li>Kent Island High School</li>
+                </ul>
+            </article>
+            <article class="about-card">
+                <h2>Experience</h2>
+                <ul>
+                    <li>Employed by KBR, supporting NASA's <a href="https://science.nasa.gov/mission/davinci/" target="_blank" rel="noreferrer">DAVINCI mission</a>, with data-work contributions to its July 2026 <a href="https://science.nasa.gov/blogs/planetary-expeditions/2026/07/14/utah-helicopter-flights-test-nasas-davinci-mission-to-venus/" target="_blank" rel="noreferrer">Utah helicopter flight test</a>.</li>
+                    <li>Five-plus years of programming experience</li>
+                    <li>Worked on a customer ticketing system for a local tech company</li>
+                    <li>Placed in multiple high school programming competitions</li>
+                    <li>Designed and completed embedded systems projects</li>
+                </ul>
+                <p class="resume-link"><a class="button" href="/media/HR_resume.pdf" download>Download résumé</a></p>
+            </article>
+            <article class="about-card">
+                <h2>Outside the lab</h2>
+                <ul>
+                    <li>Learning to surf</li>
+                    <li>Computer gaming</li>
+                    <li>Movies and reviews on Letterboxd (@haydenRich)</li>
+                    <li>Exploring every kind of music</li>
+                </ul>
+            </article>
+        </section>
+    </main>
+    <div id="footer"></div>
+</body>
+</html>

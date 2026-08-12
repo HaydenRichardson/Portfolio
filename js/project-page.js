@@ -11,13 +11,13 @@ fetch("/data/projects.json")
         }
         const mediaContainer = document.getElementById("media");
         const link = document.getElementById("link");
-        document.title = project.title + " | My Portfolio";
+        document.title = project.title + " · Hayden Richardson";
         document.getElementById("title").textContent = project.title;
         document.getElementById("date").textContent = project.date;
         document.getElementById("description").textContent = project.description;
-        document.getElementById("tech").textContent = "Tech: " + project.tech.join(", ");
+        document.getElementById("tech").textContent = project.tech.join(", ");
         if(project.link){
-            link.textContent = "View Project on GitHub";
+            link.textContent = "View on GitHub ↗";
             link.href = project.link;
             link.target = "_blank";
         } else{
@@ -34,5 +34,10 @@ fetch("/data/projects.json")
         } else {
             mediaContainer.style.display = "none";
         }
-        document.getElementById("content").textContent = project.content;
+        const content = document.getElementById("content");
+        if (project.content) {
+            content.textContent = project.content;
+        } else {
+            content.style.display = "none";
+        }
     });

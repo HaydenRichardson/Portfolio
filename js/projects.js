@@ -8,12 +8,12 @@ fetch("/data/projects.json")
             div.className = "project";
 
             div.innerHTML = `
-            <h2>${project.title}</h2>
-            <p>${project.description}</p>
-            <a href=project.html?id=${project.id}>View Project</a>
+                <h2>${project.title}</h2>
+                <p>${project.description}</p>
+                <a href="project.html?id=${encodeURIComponent(project.id)}">View project</a>
             `;
 
             container.appendChild(div);
         });
     })
-    .catch(err => console.err("Failed to load projects:", err));
+    .catch(err => console.error("Failed to load projects:", err));

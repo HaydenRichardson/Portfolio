@@ -1,27 +1,38 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Project</title>
-        <link rel="stylesheet" href="style.css">
-        <link rel="icon" type="image/x-icon" href="/media/HR_Favicon.png">
-        <script src="/js/header.js"></script>
-        <script src="/js/footer.js"></script>
-        <script src="/js/portfolio.js"></script>
-    </head>
-    <body>
-        <div id="header"></div>
-            <main>
-                <h1 class="project-page" id="title"></h1>
-                <div class="project-main-container">
-                    <p id="date"></p>
-                    <p id="description"></p>
-                    <p id="tech"></p>
-                    <div id="content"></div>
-                    <a id="link"></a>
-                    <div id="media" class="media-row"></div>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project · Hayden Richardson</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="/media/HR_Favicon.png">
+    <script src="/js/header.js" defer></script>
+    <script src="/js/footer.js" defer></script>
+    <script src="/js/project-page.js" defer></script>
+</head>
+<body>
+    <div id="header"></div>
+    <main class="project-page">
+        <section class="project-intro" aria-labelledby="title">
+            <p class="eyebrow">Project dossier</p>
+            <h1 id="title"></h1>
+            <div class="project-summary">
+                <div class="project-meta">
+                    <p><strong>Completed</strong><span id="date"></span></p>
+                    <p><strong>Toolkit</strong><span id="tech"></span></p>
                 </div>
-            </main>
-        <div id="footer"></div>
-        <script src="/js/project-page.js"></script>
-    </body>
+                <div class="project-copy">
+                    <p id="description"></p>
+                    <p id="content"></p>
+                    <a id="link" class="button project-link"></a>
+                </div>
+            </div>
+        </section>
+        <div id="media" class="media-row" aria-label="Project media"></div>
+    </main>
+    <div id="footer"></div>
+</body>
 </html>
