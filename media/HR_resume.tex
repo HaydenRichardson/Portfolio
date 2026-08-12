@@ -1,0 +1,124 @@
+% Resume in Latex
+% Author: Hayden Richardson
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+\titleformat{\section}{\vspace{-4pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+\pdfgentounicode=1
+
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{%
+  \item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}
+}
+\newcommand{\resumeProjectHeading}[2]{%
+  \item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}
+}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
+
+\begin{document}
+
+\begin{center}
+    \textbf{\Huge \scshape Hayden Richardson} \\ \vspace{1pt}
+    \small 443-988-1784 $|$ \href{mailto:haydenRich24@gmail.com}{\underline{haydenRich24@gmail.com}} $|$
+    \href{https://linkedin.com/in/hayden-richardson-56ab16385/}{\underline{linkedin.com/in/hayden-richardson-56ab16385/}} $|$
+    \href{https://github.com/HaydenRichardson}{\underline{github.com/HaydenRichardson}}
+\end{center}
+
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {University Of Maryland}{College Park, MD}
+    {B.S. in Computer Engineering}{Aug. 2025 -- Present}
+    \resumeItemListStart
+      \item \footnotesize CS coursework: Object-Oriented Programming I \& II, Discrete Structures, Introduction to Computer Systems
+      \item \footnotesize Engineering coursework: Introduction to Electrical \& Computer Engineering, Digital Logic Design, Electric Circuits
+      \item \footnotesize Math coursework: Calculus II, Differential Equations, Linear Algebra
+    \resumeItemListEnd
+  \resumeSubheading
+    {Chesapeake College}{Wye Mills, MD}
+    {General education courses}{Aug. 2024 -- May 2025}
+\resumeSubHeadingListEnd
+
+\section{Experience}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Software Engineering Intern}{Jun. 2026 -- Present}
+    {KBR}{Goddard Space Flight Center, Greenbelt, MD}
+    \resumeItemListStart
+      \resumeItem{Collaborate with NASA's DAVINCI Ground System Manager on a software-tool trade study and prototyping effort for mission ground-system capabilities.}
+      \resumeItem{Contributed data work during DAVINCI's July 2026 Utah helicopter flight test and research emerging technologies with project leads to identify ground-system infrastructure improvements.}
+    \resumeItemListEnd
+  \resumeSubheading
+    {Software Engineering Intern}{Mar. 2023 -- Aug. 2024}
+    {New Vertical Technologies}{Stevensville, MD}
+    \resumeItemListStart
+      \resumeItem{Assisted in creating and updating a full-stack employee and customer ticketing system used by 200+ employees and customers.}
+      \resumeItem{Explored React, CodeIgniter, and Flutter to prototype three-plus client-facing applications.}
+      \resumeItem{Provided technical support and troubleshooting for customer hardware and software issues.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{LED Controller} $|$ \emph{Python, Arduino, PySerial, Discord API}}{Sep. 2023}
+    \resumeItemListStart
+      \resumeItem{Developed a Discord bot to control an RGB LED strip remotely.}
+      \resumeItem{Used Arduino, PySerial, and the Discord API to process real-time commands with less than 0.5-second latency.}
+    \resumeItemListEnd
+  \resumeProjectHeading{\textbf{Digital Hall Pass Mock-up} $|$ \emph{React, Node.js, Postgres}}{Dec. 2023}
+    \resumeItemListStart
+      \resumeItem{Used React and Node.js to create a basic full-stack web application that acted as a student hall pass.}
+      \resumeItem{Designed features to log time, destination, and origin, eliminating the need for manual tracking.}
+    \resumeItemListEnd
+  \resumeProjectHeading{\textbf{Automatic Cat Feeder} $|$ \emph{Arduino, Embedded Systems}}{Jan. 2026}
+    \resumeItemListStart
+      \resumeItem{Designed and built an embedded automatic cat feeder using Arduino, a DS3231 real-time clock, and a servo-driven dispensing mechanism.}
+      \resumeItem{Integrated a load cell and HX711 ADC to monitor bowl weight in real time and prevent overfilling through software feedback control.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\section{Technical Skills}
+\resumeSubHeadingListStart
+  \resumeItemListStart
+    \resumeItem{\textbf{Languages}: Java, C++ (Arduino), Python, SQL (Postgres), JavaScript, HTML/CSS, PHP}
+    \resumeItem{\textbf{Frameworks}: React, Node.js, CodeIgniter, Flutter}
+    \resumeItem{\textbf{Developer Tools}: Git, GitHub, VS Code, Visual Studio, Linux, Eclipse, PhpStorm}
+    \resumeItem{\textbf{Libraries}: PySerial, NumPy}
+    \resumeItem{\textbf{Other}: Embedded Systems, Hardware/Software Integration}
+  \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}

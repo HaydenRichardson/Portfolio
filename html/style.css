@@ -188,7 +188,7 @@ header {
 .project a::after { content: "↗"; margin-left: 0.45rem; transition: transform 160ms ease; display: inline-block; }
 .project a:hover::after { transform: translate(0.15rem, -0.15rem); }
 
-.page-heading { padding: clamp(3rem, 8vw, 6rem) 0 2.75rem; border-bottom: 1px solid var(--line); }
+.page-heading { position: relative; padding: clamp(3rem, 8vw, 6rem) 0 2.75rem; overflow: hidden; border-bottom: 1px solid var(--line); }
 .page-heading h1 { max-width: 14ch; font-size: clamp(3rem, 7vw, 5.5rem); }
 .page-heading p { max-width: 41rem; margin: 1.25rem 0 0; color: var(--muted); font-size: 1.1rem; }
 
@@ -215,6 +215,8 @@ header {
 
 footer { width: min(100% - 2.5rem, var(--max-width)); margin: 0 auto; padding: 1.2rem 0 1.7rem; display: flex; justify-content: space-between; color: var(--subtle); font-size: 0.8rem; border-top: 1px solid var(--line); }
 footer p { margin: 0; }
+.footer-identity { display: inline-flex; align-items: center; gap: 0.45rem; }
+.footer-identity img { width: 1.35rem; height: 1.35rem; object-fit: contain; opacity: 0.85; }
 
 @media (max-width: 46rem) {
     main, header, footer { width: min(100% - 1.5rem, var(--max-width)); }
